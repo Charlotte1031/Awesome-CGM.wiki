@@ -26,5 +26,5 @@ Below are scripts we have written to pre-process the data:
 
 ## Use Agreements
 
-This dataset comes with the following license:
+This data set comes with the following license:
 [Attribution ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/legalcode)
