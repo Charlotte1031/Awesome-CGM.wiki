@@ -1,10 +1,12 @@
 ## Study Summary
 
-[Link to data](https://doi.org/10.5281/zenodo.1421615)
+[Link to data](https://doi.org/10.5281/zenodo.1421615)  
 
-Sample Size | Diabetes Type | CGM Device | Duration
-:---: | :---: | :---: | :---:
-9 | Type 1 | iPro 2 Professional CGM | 4 days
+This study focused on the use of wearable devices in a non clinical setting. There are nine type 1 diabetes patients. A large variety of data other than CGM data was collected for this study, designed for research on correlations between glucose levels and physiological measures such as ECG.
+
+Sample Size | Diabetes Type | Age Group | CGM Device | Duration
+:---: | :---: | :---: | :---: | :-:
+9 | Type 1 | Adult (18+)| iPro 2 Professional CGM | 4 days
 
 ## Covariate Data
 The following data is available at the above link, in addition to the CGM data. 
