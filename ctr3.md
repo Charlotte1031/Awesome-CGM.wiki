@@ -31,12 +31,3 @@ full text require purchase access
 ## Use agreements 
 This dataset comes with the following data use agreement:
 "Use of these ...
-
-## Contributions
-
-Task | Main | Assisted
-:-: | :-: | :-: 
-Dataset Found | Elizabeth Chun
-CGM Processed | David Buchanan
-Covariates Processed | Sangaman Senthil | Elizabeth Chun
-WIki Page | Elizabeth Chun
