@@ -7,7 +7,7 @@ Sample Size | Diabetes Type | CGM Device | Duration
 :---: | :---: | :---: | :---:
 57 | Healthy (no prior diabetes diagnosis) | Dexcom G4 | varies
 
-## Non-CGM Data
+## Covariate Data
 The following data is available at the above link, in addition to the CGM data
 - A1c
 - Mealtimes
