@@ -10,7 +10,7 @@ Sample size | diabetes type | CGM device | Duration
 ## Covariate Data
 
 The following data is available at the above link, in addition to the CGM data.
-- A1c
+- A1C
 - Insulin
 - Mealtimes
 - Ketones
