@@ -17,4 +17,4 @@ Each data set is listed below by the first author on the original paper. The dat
 * Healthy 
 	* [Hall (2018)](https://github.com/irinagain/Awesome-CGM/wiki/Hall-(2018))
 * Other
-	* [%C3%85m (2018)](https://github.com/irinagain/Awesome-CGM/wiki/%C3%85m-(2018))
+	* [Åm (2018)](https://github.com/irinagain/Awesome-CGM/wiki/%C3%85m-(2018))
