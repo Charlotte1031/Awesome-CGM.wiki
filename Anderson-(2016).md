@@ -32,7 +32,7 @@ full text require purchase access
 
 
 ## Use agreements 
-This dataset comes with the following data use agreement:  
+This data set comes with the following data use agreement:  
 
 > Use of these these publicly-available data requires that you include the following attribution and disclaimer in any publication, presentation or communication resulting from use of the data:  
 >
