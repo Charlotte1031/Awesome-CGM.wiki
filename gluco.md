@@ -21,8 +21,8 @@ The following data is available at the above link, in addition to the CGM data
 
 ## Pre-processing Scripts
 Below are scripts we have written to pre-process the data:
-- [CGM pre-processor](/pictures/ratatouille.jpg)
-- [Covariates pre-processor](broken link)
+- [CGM pre-processor](broken link) R Script
+- [Covariates pre-processor](broken link) R Script
 
 ## Link to Paper(s)
 
