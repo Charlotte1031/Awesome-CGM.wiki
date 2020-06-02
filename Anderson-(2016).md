@@ -5,7 +5,9 @@ This study was designed to test a closed-loop control-to-range artificial pancre
 
 Sample size | diabetes type | CGM device | Duration
 :---: | :---: | :---: | :---: 
-30 (Phase 1)<br>14 (Phase 2)| Type 1 | Dexcom G4 Platinum | 6-9 weeks (Phase 1)<br>20+ weeks (Phase 2) 
+30 (Phase 1)<br>14 (Phase 2)| Type 1 | Dexcom G4 Platinum | 6-9 weeks (Phase 1)<br>20+ weeks (Phase 2)  
+
+Note: The first author and date listed for this study comes from the Phase 1 published paper.
 
 ## Covariate Data
 
