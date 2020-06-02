@@ -1,4 +1,4 @@
-# Study Summary
+## Study Summary
 
 [Link to data](https://public.jaeb.org/jdrfapp2/stdy/465)
 
@@ -6,7 +6,7 @@ Sample size | diabetes type | CGM device | Duration
 :---: | :---: | :---: | :---: 
 30 (Phase 1)<br>14 (Phase 2)| Type 1 | Dexcom G4 Platinum | 6-9 weeks (Phase 1)<br>20+ weeks (Phase 2) 
 
-# Non-CGM Data
+## Non-CGM Data
 
 The following data is available at the above link, in addition to the CGM data.
 - A1c
@@ -15,11 +15,11 @@ The following data is available at the above link, in addition to the CGM data.
 - Ketones
 - Medications
 
-# Pre-processing Scripts
+## Pre-processing Scripts
 Below are scripts we have written to pre-process the data:
 - [CGM pre-processor](broken link) R script
 
-# Link to Paper(s)
+## Link to Paper(s)
 
 Here are paper(s) on this study:
 
@@ -28,11 +28,11 @@ Here are paper(s) on this study:
 full text require purchase access
 
 
-# Use agreements 
+## Use agreements 
 This dataset comes with the following data use agreement:
 "Use of these ...
 
-# Contributions
+## Contributions
 
 Task | Main | Assisted
 :-: | :-: | :-: 
