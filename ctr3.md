@@ -6,7 +6,7 @@ Sample size | diabetes type | CGM device | Duration
 :---: | :---: | :---: | :---: 
 30 (Phase 1)<br>14 (Phase 2)| Type 1 | Dexcom G4 Platinum | 6-9 weeks (Phase 1)<br>20+ weeks (Phase 2) 
 
-## Non-CGM Data
+### Non-CGM Data
 
 The following data is available at the above link, in addition to the CGM data.
 - A1c
