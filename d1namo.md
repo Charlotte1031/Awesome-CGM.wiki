@@ -1,6 +1,6 @@
 ## Study Summary
 
-[Link to download data](https://doi.org/10.5281/zenodo.1421615)
+[Link to data](https://doi.org/10.5281/zenodo.1421615)
 
 Sample Size | Diabetes Type | CGM Device | Duration
 :---: | :---: | :---: | :---:
