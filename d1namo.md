@@ -6,7 +6,7 @@ Sample Size | Diabetes Type | CGM Device | Duration
 :---: | :---: | :---: | :---:
 9 | Type 1 | iPro 2 Professional CGM | 4 days
 
-## Non-CGM Data
+## Covariate Data
 The following data is available at the above link, in addition to the CGM data. 
 - Insulin
 - ECG
