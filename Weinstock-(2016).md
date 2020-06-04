@@ -1,9 +1,8 @@
 ## Study Summary
-[Link to data](https://public.jaeb.org/t1dx/stdy/320)
-> Must enter name, email, institution and purpose upon download  
+[Link to data.](https://public.jaeb.org/t1dx/stdy/320) Must enter name, email, institution and purpose upon download  
 
 
-The purpose of this study was to identify factors associated with severe hypoglycemia in older adults with type 1 diabetes. The total sample size was 200 participants: 100 cases, 100 control. The Dexcom SEVEN PLUS was used to continuosly monitor glucose levels for a span of 2 weeks. 
+The purpose of this study was to identify factors associated with severe hypoglycemia in older adults with type 1 diabetes. The total sample size was 200 participants: 100 cases, 100 control. The Dexcom SEVEN PLUS was used to continuously monitor glucose levels for a span of 2 weeks. 
 
 Sample size | Diabetes Type | Age Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
