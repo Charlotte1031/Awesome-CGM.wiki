@@ -1,4 +1,5 @@
 [Link to data](https://public.jaeb.org/t1dx/stdy/320) - Must enter name, email, institution and purpose upon download.
+[Link to Publication](https://care.diabetesjournals.org/content/39/4/603) 
 
 ## Study Summary  
 
@@ -19,12 +20,6 @@ The following data is available at the above link, in addition to the CGM data.
 ## Pre-processing Scripts
 Below are scripts we have written to pre-process the data:
 - [CGM pre-processor](broken link) R script
-
-## Link to Paper(s)
-
-American Diabetes Association [Article](https://care.diabetesjournals.org/content/39/4/603) 
-
-
 
 ## Use agreements 
 This data set comes with the following data use agreement:  
