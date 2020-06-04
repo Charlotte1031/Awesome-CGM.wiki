@@ -1,4 +1,4 @@
-# iglu-data
+# Awesome-CGM
 This repository is a collection of publicly available continuous glucose monitoring (CGM) data gathered by Irina et. al as part of their Aggie Research Project. 
 
 ## Data Set Table
