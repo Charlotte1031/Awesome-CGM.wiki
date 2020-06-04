@@ -24,11 +24,6 @@ The following data is available at the above link, in addition to the CGM data.
 Below are scripts we have written to pre-process the data:
 - [CGM pre-processor](broken link) R script
 
-## Link to Paper(s)
-
-National Center for Biotechnology Information [Article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2258153/) 
-
-
 
 ## Use agreements 
 This data set comes with the following data use agreement:  
