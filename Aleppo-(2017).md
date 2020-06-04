@@ -23,7 +23,7 @@ Below are scripts we have written to pre-process the data:
 
 ## Link to Paper(s)
 
-[American Diabetes Association](https://care.diabetesjournals.org/content/40/4/538) 
+American Diabetes Association [Article](https://care.diabetesjournals.org/content/40/4/538) 
 
 
 
