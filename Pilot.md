@@ -1,14 +1,13 @@
-#Pilot
+Link to data
 
-This is an example wiki page
-## Information
-*Project description*
+## Study Summary
 
-## Preprocessor
-Link to preprocessor in code?
+## Covariate Data
 
-## Raw data (if we can rehost??)
-*link*
+## Pre-processing Scripts
 
-## Source 
-*link*
+
+## Link to Paper(s)
+
+## Use Agreements
+
