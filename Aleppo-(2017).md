@@ -1,11 +1,11 @@
-[Link to CGM Data](https://public.jaeb.org/t1dx/stdy/329) - Must enter name, email, institution and purpose upon download.
+[Link to CGM data](https://public.jaeb.org/t1dx/stdy/329) - Must enter name, email, institution and purpose upon download.
 
-[Link to Publication](https://care.diabetesjournals.org/content/40/4/538)
+[Link to original paper](https://care.diabetesjournals.org/content/40/4/538)
 
 ## Study Summary  
 The purpose of this study was to determine whether the use of continuous glucose monitoring (CGM) without blood glucose monitoring (BGM) measurements is as safe and effective as using CGM with BGM in adults (25-40) with type 1 diabetes. The total sample size was 225 participants. The Dexcom G4 was used to continuously monitor glucose levels for a span of 6 months. 
 
-Sample size | Diabetes Type | Age Group | CGM device | Duration
+Sample size | Diabetes Type | Population Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
 225 | Type 1 | Adult (25-40) | Dexcom G4 | 6 months  
 
