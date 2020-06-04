@@ -1,13 +1,13 @@
-[Link to CGM Data](https://public.jaeb.org/direcnet/stdy/160) - Must enter name, email, institution and purpose upon download.
+[Link to CGM data](https://public.jaeb.org/direcnet/stdy/160) - Must enter name, email, institution and purpose upon download.
 
-[Link to Publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2258153/) - National Center for Biotechnology Information 
+[Link to original paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2258153/) - National Center for Biotechnology Information 
 
 
 ## Study Summary  
 
 The purpose of this study was to find out how often low blood sugar (hypoglycemia) occurs during the night after exercise in late afternoon for children aged 10 to 18 with type 1 diabetes. The total sample size was 50 participants. The OneTouch Ultra Meter was used to continuously monitor glucose levels during two seperate 24 hours periods. 
 
-Sample size | Diabetes Type | Age Group | CGM device | Duration
+Sample size | Diabetes Type | Population Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
 50 | Type 1 | Children (10-18) | OneTouch Ultra Meter | 48 hours  
 
