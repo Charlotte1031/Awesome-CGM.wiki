@@ -16,7 +16,7 @@ Below are scripts we have written to pre-process the data:
 
 
 ## Link to Paper(s)
-[Original Paper](https://dx.doi.org/10.1016%2Fj.jpeds.2007.03.047)
+[Original Paper](https://pubmed.ncbi.nlm.nih.gov/17889075/)
 
 ## Use Agreements
 This data set comes with the following data use agreement:  
