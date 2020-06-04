@@ -1,4 +1,4 @@
-[Link to data.](https://public.jaeb.org/direcnet/stdy/160) Must enter name, email, institution and purpose upon download.
+[Link to data](https://public.jaeb.org/direcnet/stdy/160) - Must enter name, email, institution and purpose upon download.
 
 ## Study Summary  
 
