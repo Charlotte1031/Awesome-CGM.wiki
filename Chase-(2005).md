@@ -1,10 +1,14 @@
+[Link to CGM data](https://public.jaeb.org/direcnet/stdy/159)  
+
+[Link to original paper](https://doi.org/10.2337/diacare.28.5.1101)
+
+
 ## Study Summary
 
-[Link to Data](https://public.jaeb.org/direcnet/stdy/159)  
 
 This study focused on the use of the GlucoWatch G2 Biographer as a tool to help in diabetes care. The 200 subjects were randomly assigned to test (CGM) or control (self-monitoring blood glucose). At the end of the study duration, A1c measurements were used to compare the two groups.  
 
-Sample size | Diabetes Type | Age Group | CGM device | Duration
+Sample size | Diabetes Type | Population Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
 200 | Type 1 | Children (7-18) | GlucoWatch G2 Biographer | 6 months  
 
@@ -21,9 +25,6 @@ The following data is available at the above link, in addition to the CGM data.
 ## Pre-processing Script(s)
 Below are scripts we have written to pre-process the data:
 - [CGM pre-processor](broken link) R script
-
-## Link to Paper(s)
-[Original Paper](https://doi.org/10.2337/diacare.28.5.1101)
 
 ## Use agreements 
 This data set comes with the following data use agreement:  
