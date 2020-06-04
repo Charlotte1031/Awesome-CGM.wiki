@@ -9,7 +9,7 @@ This study was designed as a pilot study to analyze use of a CGM for children wi
 
 Sample size | Diabetes Type | Population Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
-30 (insulin pump)<br>AND 30 (MDI) | Type 1 | Children (3-17) | FreeStyle Navigator | 13 Weeks
+30 (insulin pump)<br>& 30 (MDI) | Type 1 | Children (3-17) | FreeStyle Navigator | 13 Weeks
 
 ## Covariate Data
 While this study came with some covariate data, the veracity could not be determined due to discrepancies in the dates. As a result, we do not list it here.
