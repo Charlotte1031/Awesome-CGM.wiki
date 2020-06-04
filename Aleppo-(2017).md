@@ -1,4 +1,4 @@
-[Link to Data](https://public.jaeb.org/t1dx/stdy/329) - Must enter name, email, institution and purpose upon download.
+[Link to CGM Data](https://public.jaeb.org/t1dx/stdy/329) - Must enter name, email, institution and purpose upon download.
 
 [Link to Publication](https://care.diabetesjournals.org/content/40/4/538) - American Diabetes Association 
 
