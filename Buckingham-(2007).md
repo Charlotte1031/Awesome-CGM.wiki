@@ -1,9 +1,13 @@
+[Link to CGM data](https://public.jaeb.org/direcnet/stdy/166)
+
+[Link to original paper](https://pubmed.ncbi.nlm.nih.gov/17889075/)
+
 ## Study Summary
-[Link to Data](https://public.jaeb.org/direcnet/stdy/166)
+
 
 This study was designed as a pilot study to analyze use of a CGM for children with diabetes. The subjects first established a baseline during a week blinded use, followed by at home use for 3 months. 
 
-Sample size | Diabetes Type | Age Group | CGM device | Duration
+Sample size | Diabetes Type | Population Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
 30 (insulin pump)<br>AND 30 (MDI) | Type 1 | Children (3-17) | FreeStyle Navigator | 13 Weeks
 
@@ -14,9 +18,6 @@ While this study came with some covariate data, the veracity could not be determ
 Below are scripts we have written to pre-process the data:
 - [CGM pre-processor](broken link) R script
 
-
-## Link to Paper(s)
-[Original Paper](https://pubmed.ncbi.nlm.nih.gov/17889075/)
 
 ## Use Agreements
 This data set comes with the following data use agreement:  
