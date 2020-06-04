@@ -1,5 +1,5 @@
 # iglu-data
-This repository is a collection of publicly available continuous glucose monitoring (CGM) data gathered by Irina et. al as part of their Aggie Research Project. The table below lists each collected data set with additional information on the study. Click on the name of the data set for the link to download the data, a link to original publication, a brief study summary, and more. 
+This repository is a collection of publicly available continuous glucose monitoring (CGM) data gathered by Irina et. al as part of their Aggie Research Project. The table below lists each collected data set with additional information on the study. Click on the data set for the link to download the CGM data, a link to original publication, a brief study summary, and more. 
 
 ## Data Set Table
 
@@ -15,7 +15,7 @@ This repository is a collection of publicly available continuous glucose monitor
 
 ## Data Set List
 
-The data sets are listed below by category. Within each category, the data sets are alphabetically organized by last name of the first author for the original publication. Click on the name of the data set for the link to download the data, a link to original publication, a brief study summary, and more. 
+The data sets are listed below by category. Within each category, the data sets are alphabetically organized by last name of the first author for the original publication. Click on the data set for the link to download the CGM data, a link to original publication, a brief study summary, and more. 
 
 * Type 1
 	* [Aleppo (2017)](https://github.com/irinagain/Awesome-CGM/wiki/Aleppo-(2017))
