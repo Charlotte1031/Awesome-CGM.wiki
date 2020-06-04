@@ -1,6 +1,6 @@
 [Link to CGM Data](https://doi.org/10.5281/zenodo.1421615)
 
-[Link to Publication](https://doi.org/10.1016/j.imu.2018.09.003)  
+[Link to Publication](https://doi.org/10.1016/j.imu.2018.09.003) - ScienceDirect
 
 ## Study Summary
 
