@@ -1,0 +1,38 @@
+## Study Summary
+[Link to data](https://public.jaeb.org/t1dx/stdy/320)  
+
+The purpose of this study was to identify factors associated with severe hypoglycemia in older adults with type 1 diabetes. The total sample size was 200: 100 cases, 100 control. The Dexcom SEVEN PLUS was used to monitor glucose levels for a span of 2 weeks. 
+
+Sample size | Diabetes Type | Age Group | CGM device | Duration
+:---: | :---: | :---: | :---: | :-:
+200 | Type 1 | Older Adult (60+) | Dexcom SEVEN PLUS | 14 days  
+
+## Covariate Data
+
+The following data is available at the above link, in addition to the CGM data.
+- Insulin
+- Medications
+- Gender
+- Race
+
+## Pre-processing Scripts
+Below are scripts we have written to pre-process the data:
+- [CGM pre-processor](broken link) R script
+
+## Link to Paper(s)
+
+(https://care.diabetesjournals.org/content/39/4/603) 
+
+
+
+## Use agreements 
+This data set comes with the following data use agreement:  
+
+> Use of the T1D Exchange publicly-available data requires that you include the following attribution and disclaimer in any publication, presentation or communication resulting from use of these data:
+>  
+> The source of the data is the T1D Exchange, but the analyses, content and conclusions presented herein are solely the responsibility of the authors and have not been reviewed or approved by the T1D Exchange.
+> 
+> In addition, the T1D Exchange should be notified via email (publicdatasetuse@t1dexchange.org) when a manuscript (send title) or abstract (send title and name of meeting) reports T1D Exchange data or analyses of the data.  Please provide notification at the time of submission and again at time of acceptance.   
+
+The above use agreement comes from the JAEB/JCHR website and is presented on the download page.
+
