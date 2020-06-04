@@ -11,7 +11,7 @@ This study was designed to test CGM as a technology to assist in diabetes care. 
 
 Sample size | Diabetes Type | Population Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
-451 overall<br>322 (7-10% A1c)<br>129 (<7% A1c) | Type 1 | Mixed (Age 8+) | FreeStyle Navigator<br>Dexcom SEVEN<br>Medtronic Paradigm REAL-Time | 6 months  
+451 overall<br>322 (7-10% A1c)<br>129 (<7% A1c) | Type 1 | Mixed (Age 8+) | FreeStyle Navigator<br>& Dexcom SEVEN<br>& Medtronic Paradigm  | 6 months  
 
 Note: The first author and date listed for this study comes from the paper published on the 7-10% A1c cohort.
 
