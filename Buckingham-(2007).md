@@ -1,4 +1,4 @@
-[Link to CGM data](https://public.jaeb.org/direcnet/stdy/166)
+[Link to CGM data](https://public.jaeb.org/direcnet/stdy/166) - Must enter name, email, institution and purpose upon download.
 
 [Link to original paper](https://pubmed.ncbi.nlm.nih.gov/17889075/)
 
