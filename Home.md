@@ -1,5 +1,5 @@
 # Awesome-CGM
-This repository is a collection of publicly available continuous glucose monitoring (CGM) data gathered by Irina et. al as part of their Aggie Research Project. The data sets are listed below with additional information on each study. Click the name of data set for the link to download the CGM data, a link to original publication, a brief study summary, and more. 
+This repository is a collection of publicly available continuous glucose monitoring (CGM) data gathered by Dr. Irina Gaynanova et. al as part of their Aggie Research Project. The data sets are listed below in a table with additional information on each study. Click the name of data set for the link to download the CGM data, a link to original publication, a brief study summary, and more. 
 | Data Set | Sample Size | Diabetes type | Population Group| CGM Device | Duration |
 | :--: | :--: | :--: | :--: | :--: | :--: |
 | [Aleppo (2017)](https://github.com/irinagain/Awesome-CGM/wiki/Aleppo-(2017)) | 225 | Type 1 |Adults (25-40) |Dexcom G4 | 6 months (visits every 3 weeks) |Dexcom G4 |
