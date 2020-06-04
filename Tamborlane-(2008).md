@@ -1,0 +1,31 @@
+[Link to CGM data](https://www.jaeb.org/projects/)  
+**Note**: Data set can be found under NON-NETWORK STUDIES: JDRF Continuous Glucose Monitoring (JDRF CGM RCT)  
+Clicking the 'Public Dataset' link will immediately download the zipped files  
+
+[Paper on 7-10% A1c Cohort](https://doi.org/10.1056/nejmoa0805017)  
+[Paper on <7% A1c Cohort](https://dx.doi.org/10.2337%2Fdc09-0108)
+
+## Study Summary
+
+This study was designed to test CGM as a technology to assist in diabetes care. The randomized trial was intended to determine if CGM usage had a positive effect on diabetes management. The total subjects were split into two cohorts based on A1c results, with one cohort having initial A1c measurements from 7-10% and the second cohort of those with A1c levels <7%. Within each cohort, subjects were randomly assigned to a test (CGM) or control group. 
+
+Sample size | Diabetes Type | Population Group | CGM device | Duration
+:---: | :---: | :---: | :---: | :-:
+451 overall<br>322 (7-10% A1c)<br>129 (<7% A1c) | Type 1 | Mixed (Age 8+) | FreeStyle Navigator<br>Dexcom SEVEN<br>Medtronic Paradigm REAL-Time | 6 months  
+
+Note: The first author and date listed for this study comes from the paper published on the 7-10% A1c cohort.
+
+## Covariate Data
+
+The following data is available at the above link, in addition to the CGM data.
+- A1c
+- Insulin
+- Patient Demographics
+
+## Pre-processing Scripts
+Below are scripts we have written to pre-process the data:
+- [CGM pre-processor](broken link) R script
+
+
+## Use Agreements
+N/A
