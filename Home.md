@@ -8,7 +8,7 @@ This is a collection of publicly available continuous glucose monitoring (CGM) d
 | [Tsalikian (2005)](https://github.com/irinagain/Awesome-CGM/wiki/Tsalikian-(2005)) | 50 | Type 1|Children (10-18) |OneTouch Ultra Meter | 48 hours |
 | [Weinstock (2016)](https://github.com/irinagain/Awesome-CGM/wiki/Weinstock-(2016)) | 200 | Type 1 |Older Adults (60+) |Dexcom SEVEN PLUS | 14 days |
 | [CGMRCT](https://github.com/irinagain/Awesome-CGM/wiki/cgmrct) | 451 | Type 1 | |  | 6-12 Months |
-| [Pilot](https://github.com/irinagain/Awesome-CGM/wiki/pilot) | 30 | Type 1 | |  | 13 weeks (weekly visits) |
+| [Buckingham (2007)](https://github.com/irinagain/Awesome-CGM/wiki/pilot) | 30 (insulin pump)<br>AND 30 (MDI) | Type 1 | Children (3-17) | FreeStyle Navigator | 13 Weeks
 | [Children200](https://github.com/irinagain/Awesome-CGM/wiki/children200) | 200 | Type 1 | |  | N/A (Checked)? |
 [Hall (2018)](https://github.com/irinagain/Awesome-CGM/wiki/Hall-(2018))|57 | Healthy | Adult (18+) | Dexcom G4 | varies
 |[Åm (2018)](https://github.com/irinagain/Awesome-CGM/wiki/%C3%85m-(2018))|12 | Healthy | Pigs| FreeStyle Libre Abbot Healthcare | 8 hours
