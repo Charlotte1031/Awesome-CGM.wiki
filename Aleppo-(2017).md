@@ -36,5 +36,5 @@ This data set comes with the following data use agreement:
 > 
 > In addition, the T1D Exchange should be notified via email (publicdatasetuse@t1dexchange.org) when a manuscript (send title) or abstract (send title and name of meeting) reports T1D Exchange data or analyses of the data.  Please provide notification at the time of submission and again at time of acceptance.   
 
-The above use agreement comes from the JAEB/JCHR website and is presented on the download page.
+The above use agreement comes from the JAEB website and is presented on the download page.
 
