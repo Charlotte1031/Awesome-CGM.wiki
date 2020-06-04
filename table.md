@@ -7,4 +7,4 @@
 | [CTR3](https://github.com/irinagain/Awesome-CGM/wiki/ctr3) | 30 | Type 1 | 6-20 weeks | Yes |
 | [Children200](https://github.com/irinagain/Awesome-CGM/wiki/children200) | 200 | Type 1 | N/A (Checked)? | Yes |
 | [Aleppo (2017)](https://github.com/irinagain/Awesome-CGM/wiki/Aleppo-(2017)) | 225 | Type 1 | 6 months | Yes |
-
+| [Tsalikian (2005)](https://github.com/irinagain/Awesome-CGM/wiki/Tsalikian-(2005)) | 50 | Type 1| 48 hours | Yes |
