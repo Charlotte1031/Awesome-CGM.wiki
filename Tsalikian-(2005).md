@@ -1,7 +1,6 @@
 [Link to CGM data](https://public.jaeb.org/direcnet/stdy/160) - Must enter name, email, institution and purpose upon download.
 
-[Link to original paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2258153/) - National Center for Biotechnology Information 
-
+[Link to original paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2258153/) 
 
 ## Study Summary  
 
