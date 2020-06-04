@@ -4,7 +4,7 @@ This is a collection of publicly available continuous glucose monitoring (CGM) d
 | :--: | :--: | :--: | :--: | :--: | :--: |
 | [**Aleppo (2017)**](https://github.com/irinagain/Awesome-CGM/wiki/Aleppo-(2017)) | 225 | Type 1 |Adults (25-40) |Dexcom G4 | 6 months (visits every 3 weeks) |Dexcom G4 |
 |[**Anderson (2016)**](https://github.com/irinagain/Awesome-CGM/wiki/Anderson-(2016))|30 (Phase1)<br>14 (Phase2)| Type 1 | Adult (18+) | Dexcom G4 Platinum | 6-9 weeks<br>(Phase 1)<br>20+ weeks<br>(Phase 2)  
-| [**Buckingham (2007)**](https://github.com/irinagain/Awesome-CGM/wiki/Buckingham-(2007)) | 30 (insulin pump)<br> 30 (MDI) | Type 1 | Children (3-17) | FreeStyle Navigator | 13 Weeks
+| [**Buckingham (2007)**](https://github.com/irinagain/Awesome-CGM/wiki/Buckingham-(2007)) | 60 | Type 1 | Children (3-17) | FreeStyle Navigator | 13 Weeks
 | [**Chase (2005)**](https://github.com/irinagain/Awesome-CGM/wiki/Chase-(2005)) |200 | Type 1 | Children (7-18) | GlucoWatch G2 Biographer | 6 months 
 [**Dubosson (2018)**](https://github.com/irinagain/Awesome-CGM/wiki/Dubosson-(2018))|9 | Type 1 | Adult (18+)| iPro 2 Professional CGM | 4 days
 [**Hall (2018)**](https://github.com/irinagain/Awesome-CGM/wiki/Hall-(2018))|57 | Healthy | Adult (18+) | Dexcom G4 | varies
