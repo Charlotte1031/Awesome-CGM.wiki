@@ -23,7 +23,7 @@ Below are scripts we have written to pre-process the data:
 
 ## Link to Paper(s)
 
-[National Center for Biotechnology Information](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2258153/) 
+National Center for Biotechnology Information [Article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2258153/) 
 
 
 
