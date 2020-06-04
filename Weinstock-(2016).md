@@ -6,7 +6,7 @@ The purpose of this study was to identify factors associated with severe hypogly
 
 Sample size | Diabetes Type | Age Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
-200 | Type 1 | Older Adult (60+) | Dexcom SEVEN PLUS | 14 days  
+200 | Type 1 | Older Adults (60+) | Dexcom SEVEN PLUS | 14 days  
 
 ## Covariate Data
 
