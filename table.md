@@ -1,5 +1,4 @@
 # Table
-## Put a table here
 | Dataset | Sample Size | Diabetes type | Age Group| Duration | CGM Device |
 | :--: | :--: | :--: | :--: | :--: | :--: |
 | [CGMRCT](https://github.com/irinagain/Awesome-CGM/wiki/cgmrct) | 451 | Type 1 | | 6-12 Months |  |
@@ -8,4 +7,4 @@
 | [Children200](https://github.com/irinagain/Awesome-CGM/wiki/children200) | 200 | Type 1 | | N/A (Checked)? | |
 | [Aleppo (2017)](https://github.com/irinagain/Awesome-CGM/wiki/Aleppo-(2017)) | 225 | Type 1 | | 6 months (visits every 3 weeks) | |
 | [Tsalikian (2005)](https://github.com/irinagain/Awesome-CGM/wiki/Tsalikian-(2005)) | 50 | Type 1| | 48 hours | |
-| [Weinstock (2016)](https://github.com/irinagain/Awesome-CGM/wiki/Weinstock-(2016)) | 200 | Type 1 | | 14 days | |
+| [Weinstock (2016)](https://github.com/irinagain/Awesome-CGM/wiki/Weinstock-(2016)) | 200 | Type 1 |Older Adults (60+) | 14 days |Dexcom SEVEN PLUS |
