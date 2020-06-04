@@ -1,5 +1,6 @@
 [Link to data](https://public.jaeb.org/t1dx/stdy/320) - Must enter name, email, institution and purpose upon download.
-[Link to Publication](https://care.diabetesjournals.org/content/39/4/603) 
+
+[Link to Publication](https://care.diabetesjournals.org/content/39/4/603) - American Diabetes Association
 
 ## Study Summary  
 
