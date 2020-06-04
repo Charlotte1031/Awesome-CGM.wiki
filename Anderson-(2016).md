@@ -1,8 +1,8 @@
 [Link to CGM Data](https://public.jaeb.org/jdrfapp2/stdy/465) - Must enter name, email, institution and purpose upon download.
 
-[Link to Publication Phase 1](https://doi.org/10.2337/dc15-2468) - Full text 
+[Link to Publication: Phase 1](https://doi.org/10.2337/dc15-2468) - Full text 
  
-[Link to Publication Phase 2](https://doi.org/10.1089/dia.2016.0333) - Abstract only. Full text access requires purchase.
+[Link to Publication: Phase 2](https://doi.org/10.1089/dia.2016.0333) - Abstract only. Full text access requires purchase.
 
 ## Study Summary
 
