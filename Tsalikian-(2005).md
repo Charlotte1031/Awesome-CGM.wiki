@@ -1,16 +1,17 @@
-[Link to data.](https://public.jaeb.org/t1dx/stdy/320) Must enter name, email, institution and purpose upon download.
+[Link to data.](https://public.jaeb.org/direcnet/stdy/160) Must enter name, email, institution and purpose upon download.
 
 ## Study Summary  
 
-The purpose of this study was to identify factors associated with severe hypoglycemia in older adults (60+) with type 1 diabetes. The total sample size was 200 participants: 100 cases, 100 control. The Dexcom SEVEN PLUS was used to continuously monitor glucose levels for a span of 2 weeks. 
+The purpose of this study was to find out how often low blood sugar (hypoglycemia) occurs during the night after exercise in late afternoon for children (10-18) with type 1 diabetes. . The total sample size was 50 participants. The OneTouch Ultra Meter was used to continuously monitor glucose levels during two seperate 24 hours periods. 
 
 Sample size | Diabetes Type | Age Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
-200 | Type 1 | Older Adult (60+) | Dexcom SEVEN PLUS | 14 days  
+50 | Type 1 | Children (10-18) | OneTouch Ultra Meter | 48 hours  
 
 ## Covariate Data
 
 The following data is available at the above link, in addition to the CGM data.
+- A1C
 - Insulin
 - Medications
 - Gender
