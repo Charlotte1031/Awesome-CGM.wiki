@@ -1,4 +1,3 @@
-# Table
 | Dataset | Sample Size | Diabetes type | Age Group| Duration | CGM Device |
 | :--: | :--: | :--: | :--: | :--: | :--: |
 | [CGMRCT](https://github.com/irinagain/Awesome-CGM/wiki/cgmrct) | 451 | Type 1 | | 6-12 Months |  |
