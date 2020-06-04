@@ -1,6 +1,6 @@
-[Link to CGM Data](https://public.jaeb.org/t1dx/stdy/320) - Must enter name, email, institution and purpose upon download.
+[Link to CGM data](https://public.jaeb.org/t1dx/stdy/320) - Must enter name, email, institution and purpose upon download.
 
-[Link to Original Paper](https://care.diabetesjournals.org/content/39/4/603) - American Diabetes Association
+[Link to original paper](https://care.diabetesjournals.org/content/39/4/603) - American Diabetes Association
 
 ## Study Summary  
 
