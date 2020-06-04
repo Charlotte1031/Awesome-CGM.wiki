@@ -1,13 +1,12 @@
 Link to data
 
+Link to original paper
+
 ## Study Summary
 
 ## Covariate Data
 
 ## Pre-processing Scripts
-
-
-## Link to Paper(s)
 
 ## Use Agreements
 
