@@ -1,24 +1,6 @@
 # Awesome-CGM
 This repository is a collection of publicly available continuous glucose monitoring (CGM) data gathered by Irina et. al as part of their Aggie Research Project. 
 
-## Data Set List
-
-The collection of data sets is listed below by category. Within each category, the data sets are alphabetically organized by last name of the first author for the original publication. Click the data set for the link to download the CGM data, a link to original publication, a brief study summary, and more. 
-
-* Type 1
-	* [Aleppo (2017)](https://github.com/irinagain/Awesome-CGM/wiki/Aleppo-(2017))
-	* [Anderson (2016)](https://github.com/irinagain/Awesome-CGM/wiki/Anderson-(2016))
-	* [Dubosson (2018)](https://github.com/irinagain/Awesome-CGM/wiki/Dubosson-(2018))
-	* [Tsalikian (2005)](https://github.com/irinagain/Awesome-CGM/wiki/Tsalikian-(2005))
-	* [Weinstock (2016)](https://github.com/irinagain/Awesome-CGM/wiki/Weinstock-(2016))
-	* [CGMRCT](https://github.com/irinagain/Awesome-CGM/wiki/cgmrct)
-	* [Children](https://github.com/irinagain/Awesome-CGM/wiki/children)
-	* [Pilot](https://github.com/irinagain/Awesome-CGM/wiki/pilot)
-* Healthy 
-	* [Hall (2018)](https://github.com/irinagain/Awesome-CGM/wiki/Hall-(2018))
-* Other
-	* [Åm (2018)](https://github.com/irinagain/Awesome-CGM/wiki/%C3%85m-(2018)) (Pigs)
-
 ## Data Set Table
 The collection of data sets are listed below in a table with additional information on each study. Click the data set for the link to download the CGM data, a link to original publication, a brief study summary, and more. 
 | Data Set | Sample Size | Diabetes type | Population Group| CGM Device | Duration |
