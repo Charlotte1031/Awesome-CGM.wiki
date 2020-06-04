@@ -1,8 +1,8 @@
 # iglu-data
-This repository is a collection of publicly available continuous glucose monitoring (CGM) data gathered by Irina et. al as part of their Aggie Research Project. The table below lists each collected data set with additional information on the study. Click on the data set for the link to download the CGM data, a link to original publication, a brief study summary, and more. 
+This repository is a collection of publicly available continuous glucose monitoring (CGM) data gathered by Irina et. al as part of their Aggie Research Project. 
 
 ## Data Set Table
-
+The table below lists each collected data set with additional information on the study. Click on the data set for the link to download the CGM data, a link to original publication, a brief study summary, and more. 
 | Data Set | Sample Size | Diabetes type | Age Group| Duration | CGM Device |
 | :--: | :--: | :--: | :--: | :--: | :--: |
 | [CGMRCT](https://github.com/irinagain/Awesome-CGM/wiki/cgmrct) | 451 | Type 1 | | 6-12 Months |  |
