@@ -2,6 +2,8 @@
 
 [Link to original paper](https://doi.org/10.2337/diacare.28.5.1101)
 
+[Link back to table](https://github.com/irinagain/Awesome-CGM/wiki)
+
 
 ## Study Summary
 
