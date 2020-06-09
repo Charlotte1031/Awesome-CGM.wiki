@@ -1,6 +1,8 @@
-[Link to CGM data](https://www.jaeb.org/projects/) - Scroll to "Completed Projects" -> "Non-Network Studies" -> "JDRF Continuous Glucose Monitoring (JDRF CGM RCT)" and click "Public Dataset" to download zipped files. 
-[Link to paper on 7-10% A1c Cohort](https://doi.org/10.1056/nejmoa0805017)  
-[Link to paper on <7% A1c Cohort](https://dx.doi.org/10.2337%2Fdc09-0108)
+[Link to CGM data](https://www.jaeb.org/projects/) - Scroll to _Completed Projects -> Non-Network Studies -> JDRF Continuous Glucose Monitoring (JDRF CGM RCT)_. Click _Public Dataset_ to download zipped files. 
+
+[Link to paper on 7-10% A1c Cohort](https://doi.org/10.1056/nejmoa0805017) | [Link to paper on <7% A1c Cohort](https://dx.doi.org/10.2337%2Fdc09-0108)
+
+[Link back to table](https://github.com/irinagain/Awesome-CGM/wiki)
 
 ## Study Summary
 
