@@ -2,6 +2,8 @@
 
 [Link to original paper](https://pubmed.ncbi.nlm.nih.gov/17889075/)
 
+[Link back to table](https://github.com/irinagain/Awesome-CGM/wiki)
+
 ## Study Summary
 
 
