@@ -2,6 +2,8 @@
 
 [Link to original paper](https://doi.org/10.1016/j.imu.2018.09.003)
 
+[Link back to table](https://github.com/irinagain/Awesome-CGM/wiki)
+
 ## Study Summary
 
 This study focused on the use of wearable devices in a non clinical setting. There are nine type 1 diabetes patients. A large variety of data other than CGM data was collected for this study, designed for research on correlations between glucose levels and physiological measures such as ECG.
