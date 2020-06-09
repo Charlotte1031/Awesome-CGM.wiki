@@ -1,8 +1,6 @@
 [Link to CGM data](https://public.jaeb.org/jdrfapp2/stdy/465) - Must enter name, email, institution and purpose upon download.
 
-[Link to original paper Phase 1](https://doi.org/10.2337/dc15-2468) - Full text 
- 
-[Link to original paper Phase 2](https://doi.org/10.1089/dia.2016.0333) - Abstract only, full text requires purchase.
+[Link to original paper Phase 1](https://doi.org/10.2337/dc15-2468) - [Link to original paper Phase 2](https://doi.org/10.1089/dia.2016.0333)
 
 [Link back to table](https://github.com/irinagain/Awesome-CGM/wiki)
 
