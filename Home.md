@@ -1,6 +1,4 @@
 # Awesome-CGM
-This is a collection of publicly available continuous glucose monitoring (CGM) data gathered by Dr. Irina Gaynanova, Elizabeth Chun, Mary Martin, David Buchanan, Eric Wang, and Sangaman Senthil as part of their Aggie Research Project.
-
 Below is a table of our data set collection. Click the name of a data set for a link to download the CGM data, pre-processing scripts, and covariate information. 
 
 | Data Set | Sample Size | Diabetes type | Population Group| CGM Device | Duration |
