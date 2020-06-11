@@ -1,5 +1,5 @@
 # Awesome-CGM
-Below is a table of the data set collection. Click the name of a data set for a link to download the CGM data, pre-processing scripts, and covariate information. 
+Below is a table overview of all datasets with the links. 
 
 | Data Set | Sample Size | Diabetes type | Population Group| CGM Device | Duration |
 | :--: | :--: | :--: | :--: | :--: | :--: |
