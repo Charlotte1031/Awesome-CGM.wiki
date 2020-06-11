@@ -1,5 +1,4 @@
 # Awesome-CGM
-Below is a table overview of all datasets with the links. 
 
 | Data Set | Sample Size | Diabetes type | Population Group| CGM Device | Duration |
 | :--: | :--: | :--: | :--: | :--: | :--: |
