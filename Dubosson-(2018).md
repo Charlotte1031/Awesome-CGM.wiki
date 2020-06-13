@@ -12,6 +12,8 @@ Sample Size | Diabetes Type | Population Group | CGM Device | Duration
 :---: | :---: | :---: | :---: | :-:
 9 | Type 1 | Adult (18+)| iPro 2 Professional CGM | 4 days
 
+**Note:** Because of a large amount of non-CGM data, this dataset is a very large file (~10 GB) zipped.
+
 ## Covariate Data
 The following data is available at the above link, in addition to the CGM data. 
 - Insulin
