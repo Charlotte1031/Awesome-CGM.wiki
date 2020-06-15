@@ -18,7 +18,7 @@ While this study came with some covariate data, the veracity could not be determ
 
 ## Pre-processing Scripts
 Below are scripts we have written to pre-process the data:
-- [CGM pre-processor](broken link) R script
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Buckingham2007/preprocessor.r) R script
 
 
 ## Use Agreements
