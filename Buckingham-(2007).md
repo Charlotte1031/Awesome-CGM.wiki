@@ -16,8 +16,8 @@ Sample size | Diabetes Type | Population Group | CGM device | Duration
 ## Covariate Data
 While this study came with some covariate data, the veracity could not be determined due to discrepancies in the dates. As a result, we do not list it here.
 
-## Pre-processing Scripts
-Below are scripts we have written to pre-process the data:
+## Pre-processing Script
+Below is a script to pre-process the CGM data:
 - [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Buckingham2007/preprocessor.r) R script
 
 
