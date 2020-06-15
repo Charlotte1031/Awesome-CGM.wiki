@@ -22,8 +22,8 @@ The following data is available at the above link, in addition to the CGM data.
 - Breathing Rate
 - Accelerometer Data
 
-## Pre-processing Scripts
-Below are scripts we have written to pre-process the data:
+## Pre-processing Script
+Below is a script to pre-process the CGM data:
 - [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Dubosson2018/preprocessor.r) R script
 
 
