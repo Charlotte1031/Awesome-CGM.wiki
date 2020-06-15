@@ -17,8 +17,7 @@ Sample size | Diabetes Type | Population Group | CGM device | Duration
 The following data is available at the above link, in addition to the CGM data.
 - Insulin
 - Medications
-- Gender
-- Race
+- Patient Demographics
 
 ## Pre-processing Script
 Below is a script to pre-process the CGM data:
