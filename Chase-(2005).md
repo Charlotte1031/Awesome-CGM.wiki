@@ -19,10 +19,7 @@ Sample size | Diabetes Type | Population Group | CGM device | Duration
 The following data is available at the above link, in addition to the CGM data.
 - A1c
 - Insulin
-- Gender
-- Race
-- Weight
-- Height
+- Patient Demographics
 
 ## Use agreements 
 This data set comes with the following data use agreement:  
