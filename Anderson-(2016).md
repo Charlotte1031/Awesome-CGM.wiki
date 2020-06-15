@@ -23,8 +23,8 @@ The following data is available at the above link, in addition to the CGM data.
 - Ketones
 - Medications
 
-## Pre-processing Scripts
-Below are scripts we have written to pre-process the data:
+## Pre-processing Script
+Below is a script we written to pre-process the CGM data:
 - [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Anderson2016/preprocessor.r) R script
 
 
