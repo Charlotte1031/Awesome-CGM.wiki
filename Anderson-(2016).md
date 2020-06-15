@@ -25,7 +25,7 @@ The following data is available at the above link, in addition to the CGM data.
 
 ## Pre-processing Scripts
 Below are scripts we have written to pre-process the data:
-- [CGM pre-processor](broken link) R script
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Anderson2016/preprocessor.r) R script
 
 
 
