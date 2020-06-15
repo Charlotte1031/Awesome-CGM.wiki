@@ -24,8 +24,8 @@ The following data is available at the above link, in addition to the CGM data.
 - Weight
 - Height
 
-## Pre-processing Script(s)
-Below are scripts we have written to pre-process the data:
+## Pre-processing Script
+Below is a script to pre-process the CGM data:
 - [CGM pre-processor](broken link) R script
 
 ## Use agreements 
