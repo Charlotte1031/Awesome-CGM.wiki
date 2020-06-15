@@ -24,7 +24,7 @@ The following data is available at the above link, in addition to the CGM data.
 
 ## Pre-processing Script
 Below is a script written to pre-process the CGM data:
-- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/Python/Aleppo2017/preprocessor.py) R script
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/Python/Aleppo2017/preprocessor.py) Python script
 
 
 ## Use agreements 
