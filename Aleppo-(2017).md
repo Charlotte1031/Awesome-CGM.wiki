@@ -19,8 +19,7 @@ The following data is available at the above link, in addition to the CGM data.
 - A1C
 - Insulin
 - Medications
-- Gender
-- Race
+- Patient Demographics
 
 ## Pre-processing Script
 Below is a script to pre-process the CGM data:
