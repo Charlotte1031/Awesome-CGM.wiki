@@ -21,7 +21,7 @@ The following data is available at the above link, in addition to the CGM data.
 - Race
 
 ## Pre-processing Script
-Below is a script written to pre-process the CGM data:
+Below is a script to pre-process the CGM data:
 - [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/Python/Weinstock2016/preprocessor.py) Python script
 
 ## Use agreements 
