@@ -1,4 +1,4 @@
-[Link to CGM data](https://public.jaeb.org/direcnet/stdy/159)  
+[Link to CGM data](https://public.jaeb.org/direcnet/stdy/159) - Must enter name, email, institution and purpose upon download.
 
 [Link to original paper](https://doi.org/10.2337/diacare.28.5.1101)
 
