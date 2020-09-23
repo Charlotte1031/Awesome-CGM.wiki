@@ -11,7 +11,7 @@ This study was designed to assess the effectiveness of the Glucowatch Biographer
 
 Sample size | Diabetes Type | Population Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
-200 | Type 1 | Children (7-18) | Medtronic CGMS<br>GlucoWatch G2 Biographer | 6 months  
+200 | Type 1 | Children (7-18) | Medtronic CGMS<br>& Cygnus GlucoWatch G2 Biographer (GWB) | 6 months  
 
 ## Covariate Data
 
