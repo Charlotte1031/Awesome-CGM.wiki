@@ -7,12 +7,11 @@
 
 ## Study Summary
 
-
-This study focused on the use of the GlucoWatch G2 Biographer as a tool to help in diabetes care. The 200 subjects were randomly assigned to test (CGM) or control (self-monitoring blood glucose). At the end of the study duration, A1c measurements were used to compare the two groups.  
+This study was designed to assess the effectiveness of the Glucowatch Biographer (GWB) a non-invasive CGM device developed by Cygnus. All subjects underwent a baseline analysis using the Medtronic CGMS monitor, then subjects were randomized into GWB (test) and control groups. At 3 and 6 month follow-ups, the participants again wore Medtronic CGMS devices for a period of a few days. At the end of the study duration, A1c measurements were used to compare the two groups.  
 
 Sample size | Diabetes Type | Population Group | CGM device | Duration
 :---: | :---: | :---: | :---: | :-:
-200 | Type 1 | Children (7-18) | GlucoWatch G2 Biographer | 6 months  
+200 | Type 1 | Children (7-18) | Medtronic CGMS<br>GlucoWatch G2 Biographer | 6 months  
 
 ## Covariate Data
 
@@ -20,6 +19,14 @@ The following data is available at the above link, in addition to the CGM data.
 - A1c
 - Insulin
 - Patient Demographics
+
+## Pre-processing Script
+Below is a script to pre-process the Medtronic CGMS data:
+- [CGM (CGMS) pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Chase2005/preprocessor-CGMS.r) R script
+In addition, here is a script to pre-process the Cygnus GWB data:
+- [CGM (GWB) pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Chase2005/preprocessor-GWB.r) R script
+
+
 
 ## Use agreements 
 This data set comes with the following data use agreement:  
