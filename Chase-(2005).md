@@ -22,9 +22,9 @@ The following data is available at the above link, in addition to the CGM data.
 
 ## Pre-processing Script
 Below is a script to pre-process the Medtronic CGMS data:
-- [CGM (CGMS) pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Chase2005/preprocessor-CGMS.r) R script
+- [CGM (CGMS) pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Chase2005/preprocessor-CGMS.R) R script
 In addition, here is a script to pre-process the Cygnus GWB data:
-- [CGM (GWB) pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Chase2005/preprocessor-GWB.r) R script
+- [CGM (GWB) pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Chase2005/preprocessor-GWB.R) R script
 
 
 
