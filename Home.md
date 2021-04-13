@@ -23,4 +23,4 @@ Below is a table of simulators. Click on the link to see a link to the simulator
 |Creator|
 | :--: |
 |[**Lehman (2011)**](https://github.com/irinagain/Awesome-CGM/wiki/Lehman-(2011))|
-|[**Xie (2018)**](https://github.com/irinagain/Awesome-CGM/wiki/Xie-(2019))|
+|[**Xie (2018)**](https://github.com/irinagain/Awesome-CGM/wiki/Xie-(2018))|
