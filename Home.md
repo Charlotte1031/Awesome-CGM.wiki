@@ -16,3 +16,11 @@ Below is a table of CGM datasets with the links. Click the name of a data set fo
 | [**Tsalikian (2005)**](https://github.com/irinagain/Awesome-CGM/wiki/Tsalikian-(2005)) | 50 | Type 1|Children (10-18) |OneTouch Ultra Meter | 48 hours |
 | [**Weinstock (2016)**](https://github.com/irinagain/Awesome-CGM/wiki/Weinstock-(2016)) | 200 | Type 1 |Older Adults (60+) |Dexcom SEVEN PLUS | 14 days |
 |[**Åm (2018)**](https://github.com/irinagain/Awesome-CGM/wiki/%C3%85m-(2018))|12 | Healthy | Pigs| FreeStyle Libre Abbot Healthcare | 8 hours
+
+
+## Simulators 
+Below is a table of simulators. Click on the link to see a link to the simulator, use agreements, and any notes.
+|Creator|
+| :--: |
+|[**Lehman (2011)**](https://github.com/irinagain/Awesome-CGM/wiki/Lehman-(2011))|
+|[**Xie (2018)**](https://github.com/irinagain/Awesome-CGM/wiki/Xie-(2019))|
