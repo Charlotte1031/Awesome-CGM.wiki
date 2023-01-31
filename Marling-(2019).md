@@ -18,11 +18,11 @@ The following data is available at the above link, in addition to the CGM data
 - meal
 - sleep
 - work
-- others
+- etc.
 
 ## Pre-processing Script
 Below is a script to pre-process the CGM data:
-- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Marling2019/preprocessor.r) R Script
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Marling2020/preprocessor.r) R Script
 
 ## Use Agreement
 This data set requires a data use agreement. See link to CGM data for details.
