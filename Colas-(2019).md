@@ -11,7 +11,7 @@ This study includes 208 subjects all of whom were healthy at study start and 17 
 
 Sample Size | Diabetes Type | Population Group | CGM Device | Duration
 :---: | :---: | :---: | :---: | :-:
-208 (17) | Healthy (Type 2) | Adult (18+) | Medtronic Enlite CGM | 8 weeks
+208 (17) | Healthy (Type 2) | Adult (18+) | iPro | varies
 
 ## Covariate Data
 The following data is available at the above link, in addition to the CGM data
