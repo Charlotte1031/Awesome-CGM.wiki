@@ -15,7 +15,7 @@ This study examined the use of the Dexcom G6 CGM and t:Slim X2 with Control-IQ T
 ## Pre-processing Script
 
 Below is a script to pre-process the CGM data:
-- [CGM pre-processor]()
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/O_Mally2021/preprocessor.R)
 
 ## Use agreements
 
