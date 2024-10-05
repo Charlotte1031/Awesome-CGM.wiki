@@ -17,9 +17,13 @@ The study is about Type 2 diabetic individuals using Dexcom G4.
 ## Pre-processing Script
 
 Below is a script to pre-process the CGM data:
-- [CGM pre-processor]()
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Broll2021/preprocessor.r) R Script.
 
 ## Use agreements
 
 This data set comes with the following data use agreement:
-[Agreement details from JAEB website].
+> 
+> Data from the study ‘Modeling continuous glucose monitoring (CGM) data during sleep’ (Gaynanova I, Punjabi N, Crainiceanu CM. Biostatistics, 2020) has been made available under the agreement facilitated by Dr. Irina Gaynanova. A sample of data from 5 subjects is shared for research purposes and included under the terms of the ‘Iglu’ package agreement.
+> 
+
+The above use agreement comes from the investigator.

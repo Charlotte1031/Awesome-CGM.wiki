@@ -26,6 +26,7 @@ The following data is available at the above link, in addition to the CGM data
 ## Pre-processing Script
 Below is a script to pre-process the CGM data:
 - [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Colas2019/preprocessor.r) R Script
+- [CGM pre-processor (Updated)](https://github.com/irinagain/Awesome-CGM/blob/master/R/Colas2019/preprocessor_updated.r) R Script
 
 ## Use Agreement
 This data set is public.

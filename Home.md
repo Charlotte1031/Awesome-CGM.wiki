@@ -8,7 +8,7 @@ Below is a table of CGM datasets with the links. Click the name of a data set fo
 | :--: | :--: | :--: | :--: | :--: | :--: |
 | [**Aleppo (2017)**](https://github.com/irinagain/Awesome-CGM/wiki/Aleppo-(2017)) | 225 | Type 1 |Adults (25-40) |Dexcom G4 | 6 months (visits every 3 weeks) |Dexcom G4 |
 | [**Anderson (2016)**](https://github.com/irinagain/Awesome-CGM/wiki/Anderson-(2016))|30 (Phase1)<br>14 (Phase2)| Type 1 | Adult (18+) | Dexcom G4 Platinum | 6-9 weeks<br>(Phase 1)<br>20+ weeks<br>(Phase 2)  
-| [**Breton (2021)**](https://github.com/irinagain/Awesome-CGM/wiki/Breton-(2021)) | 101 | Type 1 | Children (6-13) | Dexcom G6 & t:Slim X2 with Control-IQ Technology | 16 weeks |
+| [**Breton (2021)**](https://github.com/irinagain/Awesome-CGM/wiki/Breton-(2021)) | 101 | Type 1 | Children (6-13) | Dexcom G6 | 16 weeks |
 | [**Broll (2021)**](https://github.com/irinagain/Awesome-CGM/wiki/Broll-(2021)) | 5 | Type 2 | Adults | Dexcom G4 | Varies |
 | [**Buckingham (2007)**](https://github.com/irinagain/Awesome-CGM/wiki/Buckingham-(2007)) | 60 | Type 1 | Children (3-17) | FreeStyle Navigator | 13 Weeks
 | [**Chase (2005)**](https://github.com/irinagain/Awesome-CGM/wiki/Chase-(2005)) |200 | Type 1 | Children (7-18) | Medtronic CGMS<br>& Cygnus GlucoWatch G2 Biographer (GWB) | 6 months 
@@ -32,4 +32,4 @@ Below is a table of simulators. Click on the link to see a link to the simulator
 | :--: |
 |[**Lehman (2011)**](https://github.com/irinagain/Awesome-CGM/wiki/Lehman-(2011))|
 |[**Xie (2018)**](https://github.com/irinagain/Awesome-CGM/wiki/Xie-(2018))|
-# 
+

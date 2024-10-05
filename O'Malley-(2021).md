@@ -15,9 +15,13 @@ This study examined the use of the Dexcom G6 CGM and t:Slim X2 with Control-IQ T
 ## Pre-processing Script
 
 Below is a script to pre-process the CGM data:
-- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/O_Mally2021/preprocessor.R)
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/O_Mally2021/preprocessor.R) R Script.
 
 ## Use agreements
 
 This data set comes with the following data use agreement:
-[Agreement details from JAEB website].
+> The study data entry and study management systems used by clinical sites and by Jaeb research staff will be secured and password protected.
+> At the end of the study, all study databases will be de-identified and archived at Jaeb Center for
+> Health Research and the University of Virginia Center for Diabetes Technology. Permission to transmit data will be included in the informed consent.
+
+The above use agreement comes from the JAEB website.

@@ -15,9 +15,14 @@ The study focused on children (ages 6-13) with Type 1 diabetes using the Dexcom 
 ## Pre-processing Script
 
 Below is a script to pre-process the CGM data:
-- [CGM pre-processor]()
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Breton2021/preprocessor.r) R Script.
 
 ## Use agreements
 
 This data set comes with the following data use agreement:
-[Agreement details from JAEB website].
+> 
+> Study participant research data, which is for purposes of statistical analysis and scientific reporting, will be transmitted to and stored at the Jaeb Center for Health Research and the University of Virginia Center for Diabetes Technology. This will not include the participant’s contact or identifying information. Rather, individual participants and their research data will be identified by a unique study identification number. The study data entry and study management systems used by clinical centers and by Jaeb research staff will be secured and password protected. 
+> 
+> At the end of the study, all study databases will be de-identified and archived at Jaeb Center for Health Research and the University of Virginia Center for Diabetes Technology. Permission to transmit data will be included in the informed consent.
+
+The above use agreement comes from the JAEB website and is presented on the download page.

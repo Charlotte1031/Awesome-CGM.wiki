@@ -20,6 +20,7 @@ While this study came with some covariate data, the veracity could not be determ
 Below is a script to pre-process the CGM data:
 - [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Buckingham2007/preprocessor.r) R script
 
+- [CGM pre-processor - updated](https://github.com/irinagain/Awesome-CGM/blob/master/R/Buckingham2007/preprocessor_updated.r) R script
 
 ## Use Agreements
 This data set comes with the following data use agreement:  

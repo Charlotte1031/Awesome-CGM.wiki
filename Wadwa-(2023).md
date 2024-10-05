@@ -15,21 +15,15 @@ The study is about young children (ages 2–6) with Type 1 diabetes using the t:
 
 ## Pre-processing Script
 Below is a script to pre-process the CGM data:
-- [CGM pre-processor]()
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Wadwa2023/preprocessor.r) R Script.
 
 ## Use agreements 
 This data set comes with the following data use agreement:  
 
-> Users must include the following attribution (specific to the study) in any publication, presentation, or communications:
-> “The source of the data is [Author/Rightsholder. (Year). Title of data set (Version number) [Description of form]. Retrieved from http:// ] The analyses content and conclusions presented herein are solely the responsibility of the authors and have not been reviewed or approved by [add study group name, study sponsor name and/or project name].”
-See Read Me file for attribution example specific to this dataset.
 > 
 > The Publisher of the Dataset makes no representation, guarantee, or warranty express or implied regarding the Dataset for any reason or purpose;
-> 
 > Users take full responsibility for the manner of use, and complying with all applicable rules and regulations that govern the download and use of the Dataset;
-> 
 > Users take full responsibility for any liability that comes from their use, including third-party liability;
-> 
 > Publisher of the Dataset is not responsible for liability stemming from Users download and/or use of the Dataset.
 
 The above use agreement comes from the JAEB website and is presented on the download page.

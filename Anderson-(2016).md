@@ -28,7 +28,6 @@ Below is a script to pre-process the CGM data:
 - [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Anderson2016/preprocessor.r) R script
 
 
-
 ## Use agreements 
 This data set comes with the following data use agreement:  
 

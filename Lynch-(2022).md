@@ -15,9 +15,11 @@ The study aims to evaluate the transition of Type 1 diabetes management from a h
 ## Pre-processing Script
 
 Below is a script to pre-process the CGM data:
-- [CGM pre-processor]()
+- [CGM pre-processor](https://github.com/irinagain/Awesome-CGM/blob/master/R/Lynch2022/preprocessor.r)
 
 ## Use agreements
 
 This data set comes with the following data use agreement:
-[Agreement details from JAEB website].
+> Data collected for this study will be analyzed and stored at the Coordinating Center. After the study is completed, the de-identified, archived data will be archived at the Jaeb Center. A publicly-accessible, de-identified dataset will be made available on the Jaeb Center website and/or the NIDDK data repository.
+
+The above use agreement comes from the JAEB website and study. 
